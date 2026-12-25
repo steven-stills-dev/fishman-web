@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>:root{--bg:#E1E5E2;--ink:#0D2433;--mute:#46596A;--line:#0D2433;--dark:#0D2433;--light:#F1F8FA;--on:#0D2433;--water:#62AFCB;--land:#B9D3DD;--body:#62AFCB;--hat:#14506C;--fish:#F2FBFE;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-theme="garden"]{--bg:#FCE4DC;--ink:#46183A;--mute:#744560;--line:#46183A;--dark:#2E0517;--light:#FFF4F1;--on:#2B0414;--water:#79D1BE;--land:#F6C3BC;--body:#79D1BE;--hat:#56284F;--fish:#FCF284;--or-1:#FA58A2;--or-2:#F2188B;--or-3:#CB0068}
+[data-theme="desert"]{--bg:#FFCB78;--ink:#4A1A2C;--mute:#6E3B3A;--line:#4A1A2C;--dark:#4A1A2C;--light:#FFF6E9;--on:#3B0F1F;--water:#7ED3C0;--land:#FBE3DD;--body:#F7B3C1;--hat:#175F75;--fish:#FFFDF6;--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C}
+[data-theme="abbey"]{--bg:#A3EEBB;--ink:#4A0F22;--mute:#6A3A3C;--line:#4A0F22;--dark:#3D0A1B;--light:#FFFBE3;--on:#FFFDF0;--water:#4AA591;--land:#F6DF6C;--body:#F4BC58;--hat:#4C0F21;--fish:#FFFDF0;--or-1:#DC1F4E;--or-2:#CD0247;--or-3:#9F0034}
+[data-theme="tower"]{--bg:#005044;--ink:#F6F0C4;--mute:#B4D3BC;--line:#300F35;--dark:#300F35;--light:#FBF4D6;--on:#300F35;--water:#2EB69C;--land:#F0E2B6;--body:#A28ACD;--hat:#3E1541;--fish:#E9DC80;--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C}</style>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FISH MAN · Steven Stills</title>
+    <meta name="description" content="A fishing minigame with one button, eight casts and ten fish. Play it in your browser by touch, mouse, keyboard or gamepad." />
+    <link rel="canonical" href="https://fishman.stevenstills.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Steven Stills" />
+    <meta property="og:title" content="FISH MAN · Steven Stills" />
+    <meta property="og:description" content="A fishing minigame with one button, eight casts and ten fish." />
+    <meta property="og:url" content="https://fishman.stevenstills.com/" />
+    <meta property="og:image" content="https://fishman.stevenstills.com/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A square angler in a bowler hat lifts a fish out of a lake with orange liquid." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // the colours in the link, or the ones chosen last time, before the first paint
+      try { document.documentElement.dataset.theme = location.hash.slice(1).split("+").find((w) => w && w !== "play") ?? JSON.parse(localStorage.getItem("fishman")).theme; } catch { /* the first theme */ }
+    </script>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-Mxag-HQq.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DPZx8weh.css">
+    <meta name="theme-color" content="#E1E5E2">
+  </head>
+  <body>
+    <a class="skip" href="#play">Skip to the game</a>
+    <header class="nav">
+      <div class="nav-in">
+        <a href="https://stevenstills.com/" class="nav-name">Steven Stills</a>
+        <nav class="nav-well" aria-label="Pages">
+          <a href="https://stevenstills.com/">Home</a>
+          <a href="https://stevenstills.com/articles">Articles</a>
+          <a href="https://stevenstills.com/games" aria-current="page">Games</a>
+          <a href="https://stevenstills.com/about">About</a>
+        </nav>
+        <div class="nav-out">
+          <a class="ic" href="mailto:stevenprusinskistills@proton.me" aria-label="Email Steven"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+          <a class="ic" href="https://www.linkedin.com/in/steven-stills" target="_blank" rel="noopener" aria-label="Steven on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel hero">
+        <h1 class="h1">FISH MAN</h1>
+        <p class="lede">One button, eight casts and ten fish. He is not a fish.</p>
+        <div class="acts"><span id="acts"></span><span class="best" id="best"></span></div>
+        <div id="colours"></div>
+      </section>
+      <div class="panel demo" id="demo" inert></div>
+      <section class="panel" aria-labelledby="fish-h">
+        <div class="fish-top"><h2 class="h2" id="fish-h">Ten fish to catch</h2><span id="count"></span></div>
+        <ul class="fish" id="fish"></ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-in">
+        <span>© 2026 Steven Stills</span>
+        <nav aria-label="More">
+          <button type="button" id="options">Options</button>
+          <a href="https://stevenstills.com/fishing-minigame">How it was built</a>
+        </nav>
+      </div>
+    </footer>
+
+    <noscript><p style="padding: 24px">FISH MAN needs JavaScript to run.</p></noscript>
+    <dialog id="menu" aria-labelledby="menu-h"></dialog>
+  </body>
+</html>
