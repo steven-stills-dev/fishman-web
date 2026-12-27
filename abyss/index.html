@@ -1,11 +1,16 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <style>:root{--bg:#E1E5E2;--ink:#0B2F3A;--mute:#3F6069;--line:#0B2F3A;--dark:#0B2F3A;--light:#F2FBFB;--on:#0D2433;--water:#5BBDBB;--land:#DDF1F2;--body:#62AFCB;--hat:#14506C;--fish:#FFFFFF;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325;--common:#A9B4AE;--uncommon:#3F8FE0;--rare:#E0662A;--legendary:#EBAE2A}
-[data-water="glacier"]{--bg:#2F69B0;--ink:#F1F8FF;--mute:#E0EEFC;--line:#071A38;--dark:#071A38;--light:#F1F8FF;--on:#0D2433;--water:#2F69B0;--land:#A8CEF0;--body:#62AFCB;--hat:#14506C;--fish:#FFD0DA;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
-[data-water="deep"]{--bg:#2A3878;--ink:#F0EEFF;--mute:#C9C8EE;--line:#0A0E28;--dark:#0A0E28;--light:#F0EEFF;--on:#0D2433;--water:#2A3878;--land:#6673B5;--body:#62AFCB;--hat:#14506C;--fish:#D9CBFF;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
-[data-water="abyss"]{--bg:#111727;--ink:#EAF6F0;--mute:#B7C7C4;--line:#04070D;--dark:#04070D;--light:#EAF6F0;--on:#0D2433;--water:#111727;--land:#5A6072;--body:#62AFCB;--hat:#14506C;--fish:#A9F0CB;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
-[data-water="city"]{--bg:#0C4F47;--ink:#F3FBEF;--mute:#BFDCCB;--line:#04211E;--dark:#04211E;--light:#F3FBEF;--on:#0D2433;--water:#0C4F47;--land:#6F9D92;--body:#62AFCB;--hat:#14506C;--fish:#FFE27A;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}</style>
+    <style>:root{--bg:#E1E5E2;--ink:#0B2F3A;--mute:#3F6069;--line:#0B2F3A;--dark:#0B2F3A;--light:#F2FBFB;--on:#0D2433;--water:#5BBDBB;--land:#DDF1F2;--body:#62AFCB;--hat:#14506C;--fish:#FFFFFF;--trace:#0B2F3A;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325;--common:#A9B4AE;--uncommon:#3F8FE0;--rare:#E0662A;--legendary:#EBAE2A}
+[data-water="glacier"]{--bg:#2F69B0;--ink:#F1F8FF;--mute:#E0EEFC;--line:#071A38;--dark:#071A38;--light:#F1F8FF;--on:#0D2433;--water:#2F69B0;--land:#A8CEF0;--body:#62AFCB;--hat:#14506C;--fish:#FFD0DA;--trace:#071A38;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="deep"]{--bg:#2A3878;--ink:#F0EEFF;--mute:#C9C8EE;--line:#0A0E28;--dark:#0A0E28;--light:#F0EEFF;--on:#0D2433;--water:#2A3878;--land:#6673B5;--body:#62AFCB;--hat:#14506C;--fish:#D9CBFF;--trace:#0A0E28;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="abyss"]{--bg:#111727;--ink:#EAF6F0;--mute:#B7C7C4;--line:#04070D;--dark:#04070D;--light:#EAF6F0;--on:#0D2433;--water:#111727;--land:#5A6072;--body:#62AFCB;--hat:#14506C;--fish:#A9F0CB;--trace:#04070D;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="city"]{--bg:#0C4F47;--ink:#F3FBEF;--mute:#BFDCCB;--line:#04211E;--dark:#04211E;--light:#F3FBEF;--on:#0D2433;--water:#0C4F47;--land:#6F9D92;--body:#62AFCB;--hat:#14506C;--fish:#FFE27A;--trace:#04211E;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="rift"]{--bg:#40142F;--ink:#FFEFE6;--mute:#E9BFC4;--line:#16040F;--dark:#16040F;--light:#FFEFE6;--on:#0D2433;--water:#40142F;--land:#7A3350;--body:#62AFCB;--hat:#14506C;--fish:#FFE3D6;--trace:#16040F;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="ocean"]{--bg:#CBEBC6;--ink:#0B332C;--mute:#2C5F53;--line:#071F1A;--dark:#071F1A;--light:#F4FFEE;--on:#0D2433;--water:#CBEBC6;--land:#8FD6E8;--body:#62AFCB;--hat:#14506C;--fish:#2B7461;--trace:#071F1A;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="whale"]{--bg:#7C2348;--ink:#FFEFF1;--mute:#F3BECB;--line:#2A0716;--dark:#2A0716;--light:#FFEFF1;--on:#0D2433;--water:#7C2348;--land:#F6C6CF;--body:#62AFCB;--hat:#14506C;--fish:#FFE9C9;--trace:#2A0716;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="iron"]{--bg:#CFD6D6;--ink:#1B2326;--mute:#4B575B;--line:#0C1113;--dark:#0C1113;--light:#FFFFFF;--on:#0D2433;--water:#CFD6D6;--land:#EEF2F2;--body:#62AFCB;--hat:#14506C;--fish:#5A6A72;--trace:#0C1113;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}
+[data-water="dark"]{--bg:#07060D;--ink:#F4F0FF;--mute:#B7ABDD;--line:#020106;--dark:#07060D;--light:#F4F0FF;--on:#0D2433;--water:#07060D;--land:#3A2F6B;--body:#62AFCB;--hat:#14506C;--fish:#1B1536;--trace:#CDBEFF;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325}</style>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -27,9 +32,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-BIi_4QoW.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/page-B6ISTAGN.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-C59Ku-PS.css">
+    <script type="module" crossorigin src="/assets/index-D8ApUUVT.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/page-tq7tlnX6.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B_iqX_W8.css">
     <meta name="theme-color" content="#E1E5E2">
   </head>
   <body>
@@ -53,12 +58,12 @@
     <main class="page">
       <section class="panel hero">
         <h1 class="h1">FISH MAN ABYSS</h1>
-        <p class="lede">One button, twenty creatures and thirty kilometres of line. He packed a warmer hat.</p>
+        <p class="lede">One button, <span id="size">twenty creatures and thirty kilometres</span> of line. He packed a warmer hat.</p>
         <div class="acts"><span id="acts"></span><span class="best" id="best"></span></div>
       </section>
       <div class="panel demo" id="demo" inert></div>
       <section class="panel sea" aria-labelledby="log-h">
-        <h2 class="sr-only" id="log-h">Twenty creatures to catch</h2>
+        <h2 class="sr-only" id="log-h">Creatures to catch</h2>
         <div id="log"></div>
       </section>
     </main>
