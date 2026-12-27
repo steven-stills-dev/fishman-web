@@ -66,4 +66,4 @@ void main() {
       ${e.more?.()??``}
       <details><summary>Controls</summary><p class="sub">${e.controls}</p></details>
     </div>`:``}
-    ${i?``:`<div class="stack"><button class="pour primary" data-go="resume" autofocus>Done</button></div>`}`,d=!1,f=performance.now(),t.open||t.showModal(),t.querySelector(`[autofocus]`)?.focus({preventScroll:!0}),t.scrollTop=0},go:c,toggle:u}}export{t as A,y as C,h as D,m as E,e as M,i as N,g as O,x as S,v as T,D as _,Z as a,S as b,q as c,L as d,ae as f,A as g,I as h,dt as i,a as j,d as k,ne as l,oe as m,nn as n,ut as o,re as p,$ as r,ue as s,an as t,z as u,T as v,p as w,C as x,w as y};
+    ${i?``:`<div class="stack"><button class="pour primary" data-go="resume" autofocus>Done</button></div>`}`,d=!1,f=performance.now(),t.open||t.showModal(),t.querySelector(`[autofocus]`)?.focus({preventScroll:!0}),t.scrollTop=0},go:c,toggle:u}}export{y as C,h as D,m as E,g as O,x as S,v as T,D as _,Z as a,S as b,q as c,L as d,ae as f,A as g,I as h,dt as i,d as k,ne as l,oe as m,nn as n,ut as o,re as p,$ as r,ue as s,an as t,z as u,T as v,p as w,C as x,w as y};
